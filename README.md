@@ -1,5 +1,5 @@
 # BandungPy Website
-BandungPy community website. stack fastapi + htmx.
+BandungPy community website. Stack: fastapi + htmx.
 
 ## Requirements
 - python 3.14
@@ -9,5 +9,5 @@ BandungPy community website. stack fastapi + htmx.
 - `ruff format` (code formating)
 - `ruff check` (linting)
 - `pyrefly check` (typechecking)
-- `pytest . -n auto` (tesing)
+- `pytest . -n auto` (testing)
 

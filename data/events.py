@@ -269,7 +269,7 @@ Yuk merapat, jangan sampai ketinggalan!
         "event_date": date(day=7, month=3, year=2026),
     },
     {
-        "id": "",
+        "id": "67aa4aa9-0f78-4fe2-bbe2-8e0249d59eec",
         "title": "Meetup BandungPy Januari 2026",
         "poster_url": "meetup-2026-01.jpg",
         "description": """
