@@ -1,0 +1,15 @@
+{% extends "layout.html" %}
+
+{% block head %}
+  <link href="/static/styles/styles.css" rel="stylesheet" />
+  <link href="/static/styles/not_found.css" rel="stylesheet" />
+{% endblock %}
+
+{% block content %}
+  <main class="section-shell not-found">
+    <p class="eyebrow">404 · Page not found</p>
+    <h1><span class="not-found-blue">Nothing to</span> <span class="not-found-yellow">see here.</span></h1>
+    <p>The event you are looking for may have moved or no longer exists.</p>
+    <a class="home-button" href="/">Back to home</a>
+  </main>
+{% endblock %}

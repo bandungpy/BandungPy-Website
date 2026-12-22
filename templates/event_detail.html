@@ -1,0 +1,22 @@
+{% extends "layout.html" %}
+
+{% block head %}
+  <link href="/static/styles/styles.css" rel="stylesheet" />
+  <link href="/static/styles/event_detail.css" rel="stylesheet" />
+{% endblock %}
+
+{% block content %}
+  <main class="event-page section-shell">
+    <a class="back-link" href="/events">← All events</a>
+    <article class="event-detail">
+      <img class="event-detail-poster" src="/static/events/{{ event.poster_url }}" alt="Poster for {{ event.title }}" />
+      <div class="event-detail-copy">
+        <p class="eyebrow">{{ event.event_date.strftime("%B %d, %Y") }}</p>
+        <h1>{{ event.title }}</h1>
+        {% if event.description %}
+          <p class="event-description">{{ event.description }}</p>
+        {% endif %}
+      </div>
+    </article>
+  </main>
+{% endblock %}

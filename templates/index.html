@@ -1,0 +1,131 @@
+{% extends "layout.html" %}
+
+{% block head %}
+    <link href="/static/styles/styles.css" rel="stylesheet" />
+    <link href="/static/styles/index.css?v=2" rel="stylesheet" />
+{% endblock %}
+
+{% block content %}
+    <main>
+      <!-- Hero -->
+      <section class="hero section-shell" id="home" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <h1 id="hero-title">Bandung Python<br /><span>Community</span></h1>
+        </div>
+        <div class="hero-art" aria-label="BandungPy community logo">
+          <img
+            class="hero-logo"
+            src="/static/logo/BandungPy.png"
+            alt="BandungPy logo"
+          />
+        </div>
+      </section>
+
+      <!-- About Us -->
+      <section class="about section-shell section-divider" id="about" aria-labelledby="about-title">
+        <div class="section-label">
+          <span class="section-number">00</span>
+          <span>About BandungPy</span>
+        </div>
+        <div class="about-content">
+          <h2 id="about-title">What is<br /><span>BandungPy?</span></h2>
+          <div class="about-copy">
+            <p>
+              Bandung.py (Bandung Python Community) is a regional community of Python Indonesia,
+              also known as PythonID, based in Bandung. We were created to bring together and support
+              Pythonistas in Bandung and the surrounding areas.
+            </p>
+            <p class="about-note">
+              Whether you're just starting out or have years of experience, there's a place for you
+              here.
+            </p>
+          </div>
+        </div>
+
+        <div class="network">
+          <div class="network-heading">
+            <h3><span>We are part</span> <strong>of PythonID</strong></h3>
+          </div>
+          <div class="community-list" aria-label="Python communities in our network">
+            <div class="community-card">
+              <img src="/static/logo/python-indonesia.png" alt="Python Indonesia logo" />
+              <span>PythonID (Python Jakarta)</span>
+            </div>
+            <div class="community-card community-card-current">
+              <img src="/static/logo/BandungPy.png" alt="BandungPy logo" />
+              <span>BandungPy</span>
+            </div>
+            <div class="community-card">
+              <img src="/static/logo/surabaya-py.png" alt="SurabayaPy logo" />
+              <span>SurabayaPy</span>
+            </div>
+            <div class="community-card">
+              <img src="/static/logo/python-jogja.png" alt="Python Jogja logo" />
+              <span>Python Jogja</span>
+            </div>
+            <div class="community-card">
+              <img src="/static/logo/makasar-py.png" alt="MakasarPy logo" />
+              <span>MakasarPy</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Events -->
+      <section class="events section-shell section-divider" id="events" aria-labelledby="events-title">
+        <div class="section-label">
+          <span class="section-number">01</span>
+          <span>Events</span>
+        </div>
+        <div class="events-heading">
+          <h2 id="events-title"><span class="events-title-latest">Latest</span> <span class="events-title-word">events.</span></h2>
+          <p>Meet, learn and build with the Bandung Python community.</p>
+        </div>
+        {% if events %}
+          <div class="event-grid events-preview">
+            {% for event in events %}
+              <a class="event-card" href="/events/{{ event.id }}">
+                <img src="/static/events/{{ event.poster_url }}" alt="Poster for {{ event.title }}" />
+                <div class="event-card-copy">
+                  <p class="event-date">{{ event.event_date.strftime("%B %d, %Y") }}</p>
+                  <h3>{{ event.title }}</h3>
+                  <span class="event-card-link">View event <span aria-hidden="true">↗</span></span>
+                </div>
+              </a>
+            {% endfor %}
+          </div>
+        {% else %}
+          <p class="event-empty">New community events are coming soon.</p>
+        {% endif %}
+        <a class="events-all-link" href="/events">Browse all events <span aria-hidden="true">→</span></a>
+      </section>
+
+      <!-- Contacts -->
+      <section class="contact section-shell section-divider" id="contact" aria-labelledby="contact-title">
+        <div class="section-label">
+          <span class="section-number">02</span>
+          <span>Contacts</span>
+        </div>
+        <div class="contact-content">
+          <div class="contact-intro">
+            <h2 id="contact-title">Come Say<br /><span>Hello.</span></h2>
+          </div>
+          <div class="contact-details">
+            {% for contact in contacts %}
+              <a href="{{ contact.href }}"{% if contact.href.startswith("http") %} target="_blank" rel="noreferrer"{% endif %}>
+                <span>{{ contact.label }}</span><span>{{ contact.value }} <b aria-hidden="true">↗</b></span>
+              </a>
+            {% endfor %}
+            <div class="telegram-admin">
+              <span>Telegram admins</span>
+              <p>
+                {% for admin in telegram_admins %}
+                  <a href="{{ admin.href }}" target="_blank" rel="noreferrer">{{ admin.label }}</a>{% if not loop.last %} <span>&</span> {% endif %}
+                {% endfor %}
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+{% endblock %}

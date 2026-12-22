@@ -1,0 +1,53 @@
+{% extends "layout.html" %}
+
+{% block head %}
+  <link href="/static/styles/styles.css" rel="stylesheet" />
+  <link href="/static/styles/events.css" rel="stylesheet" />
+{% endblock %}
+
+{% block content %}
+  <main class="event-page section-shell">
+    <header class="event-page-heading">
+      <h1><span class="event-heading-our">Our</span> <span>events.</span></h1>
+    </header>
+
+    <form class="event-search" action="/events" method="get" role="search">
+      <label class="sr-only" for="event-search">Search events</label>
+      <input id="event-search" type="search" name="search" value="{{ search }}" placeholder="Search events" />
+      <button type="submit">Search</button>
+    </form>
+
+    {% if events %}
+      <div class="event-grid">
+        {% for event in events %}
+          <a class="event-card" href="/events/{{ event.id }}">
+            <img src="/static/events/{{ event.poster_url }}" alt="Poster for {{ event.title }}" />
+            <div class="event-card-copy">
+              <p class="event-date">{{ event.event_date.strftime("%B %d, %Y") }}</p>
+              <h2>{{ event.title }}</h2>
+              <span class="event-card-link">View event <span aria-hidden="true">↗</span></span>
+            </div>
+          </a>
+        {% endfor %}
+      </div>
+    {% else %}
+      <p class="event-empty">No events found. Try a different search.</p>
+    {% endif %}
+
+    {% if total_pages > 1 %}
+      <nav class="pagination" aria-label="Event pages">
+        {% if current_page > 1 %}
+          <a href="/events?page={{ current_page - 1 }}{% if search %}&amp;search={{ search|urlencode }}{% endif %}" rel="prev">← Previous</a>
+        {% else %}
+          <span class="pagination-disabled">← Previous</span>
+        {% endif %}
+        <span>Page {{ current_page }} of {{ total_pages }}</span>
+        {% if current_page < total_pages %}
+          <a href="/events?page={{ current_page + 1 }}{% if search %}&amp;search={{ search|urlencode }}{% endif %}" rel="next">Next →</a>
+        {% else %}
+          <span class="pagination-disabled">Next →</span>
+        {% endif %}
+      </nav>
+    {% endif %}
+  </main>
+{% endblock %}
