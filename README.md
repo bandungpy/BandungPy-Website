@@ -1,4 +1,5 @@
 # BandungPy Website
+BandungPy community website. stack fastapi + htmx.
 
 ## Requirements
 - python 3.14
