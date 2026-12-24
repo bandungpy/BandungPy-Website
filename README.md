@@ -46,3 +46,6 @@ add/update the testing if you add/update api or pages)
 - tests/ (testing. testing named based on it's page (test_{page_name}.py))
 - main.py (server entry point)
 
+## Design System
+see [Design System](./skills/design-standard.md)
+

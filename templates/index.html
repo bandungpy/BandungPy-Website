@@ -2,7 +2,7 @@
 
 {% block head %}
     <link href="/static/styles/styles.css" rel="stylesheet" />
-    <link href="/static/styles/index.css?v=2" rel="stylesheet" />
+    <link href="/static/styles/index.css?v=4" rel="stylesheet" />
 {% endblock %}
 
 {% block content %}
@@ -79,7 +79,7 @@
         </div>
         <div class="events-heading">
           <h2 id="events-title"><span class="events-title-latest">Latest</span> <span class="events-title-word">events.</span></h2>
-          <p>Meet, learn and build with the Bandung Python community.</p>
+          <p>Meet, learn and build with Bandung Python community.</p>
         </div>
         {% if events %}
           <div class="event-grid events-preview">
@@ -100,10 +100,52 @@
         <a class="events-all-link" href="/events">Browse all events <span aria-hidden="true">→</span></a>
       </section>
 
+      <!-- Call for Speaker -->
+      <section class="speaker section-shell section-divider" id="call-for-speaker" aria-labelledby="speaker-title">
+        <div class="speaker-content">
+          <div class="speaker-heading">
+            <div class="section-label">
+              <span class="section-number">02</span>
+              <span>Call for Speaker</span>
+            </div>
+            <div class="speaker-title-row">
+              <h2 id="speaker-title">Call for<br /><span>Speaker.</span></h2>
+              <svg
+                class="speaker-mic"
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 64 64"
+                width="72"
+                height="72"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <g transform="rotate(35 32 32)">
+                  <path d="M22 9a10 10 0 0 1 20 0v16a10 10 0 0 1-20 0V9Z" />
+                  <path d="M23 17h18M23 22h18M26 33v18a6 6 0 0 0 12 0V33m-13 0h14" />
+                </g>
+              </svg>
+            </div>
+          </div>
+          <div class="speaker-copy">
+            <p>
+              Have a project, experience or idea to share? Join us as a speaker at a
+              BandungPy meetup. Newbie and experienced speakers are welcome.
+            </p>
+            <a class="speaker-link text-link" href="/call-for-speaker">
+              Become a speaker <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
       <!-- Contacts -->
       <section class="contact section-shell section-divider" id="contact" aria-labelledby="contact-title">
         <div class="section-label">
-          <span class="section-number">02</span>
+          <span class="section-number">03</span>
           <span>Contacts</span>
         </div>
         <div class="contact-content">

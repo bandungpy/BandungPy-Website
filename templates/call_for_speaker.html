@@ -1,0 +1,60 @@
+{% extends "layout/layout.html" %}
+
+{% block head %}
+  <link href="/static/styles/styles.css" rel="stylesheet" />
+  <link href="/static/styles/call_for_speaker.css" rel="stylesheet" />
+{% endblock %}
+
+{% block content %}
+  <main class="cfs-page section-shell">
+    <section class="cfs-hero" aria-labelledby="cfs-title">
+      <div class="cfs-poster-wrap">
+        <img
+          class="cfs-poster"
+          src="/static/call-for-speaker/Call-for-Speaker.jpg"
+          alt="Call for Speakers Bandung.Py poster"
+        />
+      </div>
+
+      <div class="cfs-copy">
+        <p class="cfs-eyebrow">Komunitas Bandung.Py</p>
+        <h1 id="cfs-title"><span class="cfs-title-blue">Bandung.Py</span> <span class="cfs-title-yellow">Call for Speakers!</span></h1>
+
+        <p>Punya project, pengalaman, atau topik seputar Python yang ingin kamu bagikan? Yuk jadi speaker di meetup Bandung.Py!</p>
+
+        <p>Nggak harus expert, beginner sampai experienced speaker welcome. Kalau baru pertama kali speaking, kamu juga bisa mulai dari <strong>Lightning Talk ±15 menit</strong>.</p>
+
+        <h2>Tipe talk:</h2>
+        <ul class="cfs-benefits">
+          <li>Lightning Talk ± 15 menit</li>
+          <li>Reguler Talk ± 30 menit</li>
+        </ul>
+
+        <h2>Kesempatan untuk:</h2>
+        <ul class="cfs-benefits">
+          <li>Latihan public speaking</li>
+          <li>Share project &amp; knowledge</li>
+          <li>Networking dengan Pythonistas Bandung</li>
+          <li>Berkontribusi ke komunitas</li>
+        </ul>
+
+        <div class="cfs-important" role="note">
+          <p><strong>Important:</strong> Mengisi form bukan berarti otomatis tampil di meetup bulan ini. Speaker akan dipilih dan dijadwalkan oleh organizer setiap bulannya. Jadi, kalau daftar bulan ini, kamu bisa saja mendapat jadwal bulan depan atau beberapa bulan berikutnya.</p>
+        </div>
+
+        <div class="cfs-actions">
+          <a class="cfs-button" href="{{ speaker_form_url }}" target="_blank" rel="noreferrer">
+            👉 Daftar di sini: bit.ly/bdgpyspeaker
+          </a>
+        </div>
+
+        <p class="cfs-closing">Yuk berbagi dan tumbuh bareng komunitas Python Bandung!</p>
+
+        <div class="cfs-telegram">
+          <p>💬 Belum join grup?</p>
+          <a href="{{ telegram_group_url }}" target="_blank" rel="noreferrer">t.me/bandungpy <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+{% endblock %}

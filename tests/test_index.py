@@ -81,7 +81,17 @@ def test_homepage_renders() -> None:
     assert 'id="home"' in response.text
     assert 'id="about"' in response.text
     assert 'id="events"' in response.text
+    assert 'id="call-for-speaker"' in response.text
     assert 'id="contact"' in response.text
+
+
+def test_homepage_links_to_call_for_speaker() -> None:
+    response = client.get("/")
+
+    assert response.status_code == 200
+    assert (
+        '<a class="speaker-link text-link" href="/call-for-speaker">' in response.text
+    )
 
 
 def test_homepage_shows_three_latest_events(

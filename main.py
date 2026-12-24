@@ -3,6 +3,7 @@ from fastapi.staticfiles import StaticFiles
 
 from core.jinja_template import not_found_response, templates
 from data.contacts import contacts, telegram_admins
+from pages.call_for_speaker import router as call_for_speaker_router
 from pages.events import router as events_router
 from repository.events import paginate_events
 
@@ -10,6 +11,7 @@ app = FastAPI()
 
 app.mount("/static", StaticFiles(directory="static"), name="static")
 app.include_router(events_router)
+app.include_router(call_for_speaker_router)
 
 
 @app.get("/")

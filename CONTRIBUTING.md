@@ -46,3 +46,9 @@ Q: Kalau saya berkontribusi apakah saya akan dibayar?
 
 
 A: Tidak. Project ini tidak akan membayar kontributor dan tidak akan meminta bayaran dari kontributor. Tujuan dari project opensource ini adalah memberikan kesempatan kepada developer-developer di indonesia untuk menunjukan kemampuanya terlepas dari background pekerjaan, umur, gender, expertise ataupun pengalaman kerja.
+
+
+Q: Apakah boleh kontribusi menggunakan AI atau Proyek ini melarang penggunaan AI?
+
+
+A: Boleh pake AI, dengan syarat kontributor paham dengan apa yang dikerjakan oleh AI. Disini juga tidak anti dengan AI. Proyek ini dibuat dengan target bisa di kontribusi dengan mudah baik menggunakan AI maupun Tidak.
