@@ -1,12 +1,53 @@
+from datetime import date
 from html.parser import HTMLParser
 
+import pytest
 from fastapi.testclient import TestClient
 
 from data.contacts import contacts, telegram_admins
-from data.events import events
+from data.events import Events
 from main import app
 
 client = TestClient(app)
+
+
+@pytest.fixture
+def mock_events(monkeypatch: pytest.MonkeyPatch) -> list[Events]:
+    events: list[Events] = [
+        {
+            "id": "mock-event-1",
+            "title": "Mock Event Alpha",
+            "poster_url": "mock-event-1.jpg",
+            "description": "First mock event",
+            "event_date": date(2026, 12, 1),
+        },
+        {
+            "id": "mock-event-2",
+            "title": "Mock Event Beta",
+            "poster_url": "mock-event-2.jpg",
+            "description": "Second mock event",
+            "event_date": date(2026, 11, 1),
+        },
+        {
+            "id": "mock-event-3",
+            "title": "Mock Event Gamma",
+            "poster_url": "mock-event-3.jpg",
+            "description": "Third mock event",
+            "event_date": date(2026, 10, 1),
+        },
+        {
+            "id": "mock-event-4",
+            "title": "Mock Event Delta",
+            "poster_url": "mock-event-4.jpg",
+            "description": "Fourth mock event",
+            "event_date": date(2026, 9, 1),
+        },
+    ]
+
+    import repository.events as event_repository
+
+    monkeypatch.setattr(event_repository, "event_data", events)
+    return events
 
 
 class LinkParser(HTMLParser):
@@ -43,15 +84,17 @@ def test_homepage_renders() -> None:
     assert 'id="contact"' in response.text
 
 
-def test_homepage_shows_three_latest_events() -> None:
+def test_homepage_shows_three_latest_events(
+    mock_events: list[Events],
+) -> None:
     response = client.get("/")
 
     assert response.status_code == 200
-    for event in events[:3]:
+    for event in mock_events[:3]:
         assert event["title"] in response.text
         assert f"/events/{event['id']}" in response.text
         assert f"/static/events/{event['poster_url']}" in response.text
-    assert events[3]["title"] not in response.text
+    assert mock_events[3]["title"] not in response.text
 
 
 def test_contact_links_are_correct() -> None:

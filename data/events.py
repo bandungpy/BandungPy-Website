@@ -296,4 +296,116 @@ Yuk merapat, jangan sampai ketinggalan!
             """,
         "event_date": date(day=10, month=1, year=2026),
     },
+    {
+        "id": "60343a03-a5d0-4d5e-9cbe-1e4a8e2741e5",
+        "title": "PyconID 2025",
+        "poster_url": "PyconId-2025.png",
+        "description": """
+        New momentum begins
+Indonesia’s biggest Python conference is ready to bring together community, innovation, and collaboration on one extraordinary stage.
+
+📍 Trilogi University, Jakarta
+🗓️ December 13 – 14, 2025
+
+🌐 Explore More at pycon.id
+
+#PyCon #PyConID #PyConID2025 #PyConID25 #PythonID #HIMASI
+        """,
+        "event_date": date(day=13, month=12, year=2025),
+    },
+    {
+        "id": "41fbb630-e4fc-4d53-bac4-8810de04e7e9",
+        "title": "Meetup BandungPy November 2025",
+        "poster_url": "meetup-2025-11.jpg",
+        "description": """
+            Sampurasun, Akang & Teteh! 
+
+Bandung.py Meetup kali ini bakal seru banget, karena kita kedatangan Kang Arsy dan Kang Pray! 
+
+🗓 Minggu, 16 November 2025
+🕛 Jam 13.00 WIB
+📍 Monsoon Space D'Botanica Mall
+Jl. Dr. Djunjunan No.143-149, Pajajaran, Cicendo – Bandung
+https://maps.app.goo.gl/5sNEUGxkPrwu6o1c9
+
+Ngobrol santai, sharing ilmu, kolaborasi, plus tentu aja silaturahmi bareng komunitas Python Bandung 🐍
+
+🔗 Daftar dulu di sini ya: bit.ly/bdgpymeetup
+
+🔈 Mau jadi speaker juga? Cek di sini: bit.ly/bdgpyspeaker
+
+💬 Info lebih lanjut: t.me/bandungpy
+
+Yuk merapat, jangan sampai ketinggalan!
+            """,
+        "event_date": date(day=16, month=11, year=2026),
+    },
+    {
+        "id": "2c2f831f-eb8b-4833-b75e-ad7efd50447c",
+        "title": "NgarumPy Meetup & PyNight 2025",
+        "poster_url": "meetup-2025-10.jpg",
+        "description": """
+            Sampurasun...
+Akang dan Teteh
+
+Meetup Bandung.py edisi okober ini dengan Tema NgarumPy, regular meetup seperti biasanya dengan ada lanjutan acara yaitu NightPy dengan agenda:
+
+- Sprint Web PyCon ID :
+https://github.com/pyconid/pyconid25-fe
+https://github.com/pyconid/pyconid25-be
+
+- Sharing Talks
+
+- Grill n Eat
+
+- Chill n Fun
+
+- Swimming
+
+- Billiard
+
+🗓 Kegiatan ini akan dilaksanakan pada Sabtu - Minggu, 25 - 26 Oktober 2025 pukul 14.00 WIB
+di Villa North Castle , 
+
+📍 Jl. Ligar Agung No.29, Bukit Ligar, Bandung
+https://maps.app.goo.gl/Bnb5Ma3CQNbjZWie9
+
+🔗 Daftar dulu di sini ya: https://bit.ly/bandungpynight
+🔗 Daftar dulu di sini ya: https://bit.ly/bandungpynight
+🔗 Daftar dulu di sini ya: https://bit.ly/bandungpynight
+
+Ngobrol santai, sharing ilmu, kolaborasi, plus tentu aja silaturahmi bareng komunitas Python Bandung 🐍
+
+Tertarik menjadi speaker: http://bit.ly/bdgpyspeaker
+Info lebih lanjut: https://t.me/bandungpy
+            """,
+        "event_date": date(year=2025, month=10, day=25),
+    },
+    {
+        "id": "4dc90438-60c0-40c0-9684-d02823aedee5",
+        "title": "Meetup BandungPy September 2025",
+        "poster_url": "meetup-2025-09.jpg",
+        "description": """
+            Sampurasun, Akang & Teteh! 
+
+Bandung.py Meetup kali ini bakal seru banget, karena kita kedatangan Kang Ilham dan Kang Budi! 
+
+🗓 Minggu, 21 September 2025
+🕛 Jam 12.00 WIB
+📍 Monsoon Space D'Botanica Mall
+Jl. Dr. Djunjunan No.143-149, Pajajaran, Cicendo – Bandung
+https://maps.app.goo.gl/5sNEUGxkPrwu6o1c9
+
+Ngobrol santai, sharing ilmu, kolaborasi, plus tentu aja silaturahmi bareng komunitas Python Bandung 🐍
+
+🔗 Daftar dulu di sini ya: bit.ly/bdgpymeetup
+
+🔈 Mau jadi speaker juga? Cek di sini: bit.ly/bdgpyspeaker
+
+💬 Info lebih lanjut: t.me/bandungpy
+
+Yuk merapat, jangan sampai ketinggalan!
+            """,
+        "event_date": date(year=2025, month=9, day=21),
+    },
 ]
