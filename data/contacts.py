@@ -30,8 +30,8 @@ contacts: list[Contact] = [
     },
     {
         "label": "Telegram",
-        "value": "t.me/bandung_py",
-        "href": "https://t.me/bandung_py",
+        "value": "t.me/bandungpy",
+        "href": "https://t.me/bandungpy",
     },
     {
         "label": "Email",
